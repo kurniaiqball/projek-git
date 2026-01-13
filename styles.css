@@ -1,0 +1,12 @@
+body {
+  font-family: 'Arial', sans-serif;
+}
+@media (max-width: 768px) {
+  /* Gaya untuk layar dengan lebar maksimal 768px (tablet) */
+  .container {
+    width: 100%;
+  }
+  .col-md-6 {
+    width: 100%;
+  }
+}
